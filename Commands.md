@@ -1,3 +1,3 @@
-Legendary 1
+# Weapons
 
-Legendary 2
+# Gamemode
