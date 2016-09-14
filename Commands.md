@@ -23,8 +23,15 @@ _Things with {} is required, things with [] is optional._
 * /g1 or /gmc or /gc
 * /g2 or /gma or /ga
 
+### Towards Players
+After the command, type the players name to change their gamemode.
+
 # Punishing
 * /kick {Player} [Reason]
 * /ban {Player} [Reason]
 * /mute {Player}
 * /unmute {Player}
+
+# Support
+* /issue {Report}
+* /report {Report}
