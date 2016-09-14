@@ -1,8 +1,8 @@
-_Things with <> is required, things with [] is optional._
+_Things with {} is required, things with [] is optional._
 
 # Weapons
-* /sword <Weapontype with number>
-* /armor <Armortype with number>
+* /sword {Weapontype with number}
+* /armor {Armortype with number}
 
 ### Weapon Types
 * Exotic 1 = ex1
@@ -24,7 +24,7 @@ _Things with <> is required, things with [] is optional._
 * /g2 or /gma or /ga
 
 # Punishing
-* /kick <Player> [Reason]
-* /ban <Player> [Reason]
-* /mute <Player>
-* /unmute <Player>
+* /kick {Player} [Reason]
+* /ban {Player} [Reason]
+* /mute {Player}
+* /unmute {Player}
