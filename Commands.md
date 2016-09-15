@@ -34,4 +34,13 @@ After the command, type the players name to change their gamemode.
 
 # Support
 * /issue {Report}
-* /report {Report}
+* /report {Player} {Report}
+
+# Inventory
+* /enderchest or /enderc or /echest or /ec
+* /clear
+* /invsee {Player}
+
+# Teleportation
+* /tp {Player ; All ; Coordinates}
+* /warp {WarpName}
