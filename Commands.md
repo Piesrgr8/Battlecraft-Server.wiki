@@ -42,5 +42,7 @@ After the command, type the players name to change their gamemode.
 * /invsee {Player}
 
 # Teleportation
-* /tp {Player ; All ; Coordinates}
+* /tp {Player}
+* /tpc {x, y, z}
+* /tphere {Player}
 * /warp {WarpName}
